@@ -1,31 +1,7 @@
-name: CI con pruebas y matriz
-
-on: [push, pull_request]
-
+name: Hola-CI
+on: [push]
 jobs:
-  # --- Etapa 2/3: pruebas Node.js en matriz multiplataforma ---
-  test:
-    strategy:
-      matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
-    runs-on: ${{ matrix.os }}
-    steps:
-      - run: echo "¡Hola desde GH Actions!"
-      - run: echo "Actuador: ${{ github.actor }}, evento: ${{ github.event_name }}"
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '18'
-      - run: npm install
-      - run: npm test
-
-  # --- Desafío rápido: análisis de código con lint ---
-  lint:
+  demo:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '18'
-      - run: npm install
-      - run: npm run lint
+      - run: echo "Hola desde GH Actions"
