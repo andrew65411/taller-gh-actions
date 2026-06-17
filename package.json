@@ -1,0 +1,22 @@
+{
+  "name": "taller-gh-actions",
+  "version": "1.0.0",
+  "description": "Taller GitHub Actions + VS Code: CI con pruebas Node.js, matriz multiplataforma y lint",
+  "type": "module",
+  "main": "src/suma.js",
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "github-actions",
+    "ci",
+    "node",
+    "taller"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  }
+}
